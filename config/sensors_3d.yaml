@@ -4,7 +4,7 @@ sensors:
 octomap_resolution: 0.025
 pointcloud_octomap_updater:
   sensor_plugin: occupancy_map_monitor/PointCloudOctomapUpdater
-  point_cloud_topic: /throttle_filtering_points/filtered_points
+  point_cloud_topic: /head_front_camera/points
   max_range: 2.0
   point_subsample: 1
   padding_offset: 0.1
